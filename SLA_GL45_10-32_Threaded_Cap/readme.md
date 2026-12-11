@@ -4,8 +4,8 @@ A printable GL45 bottle cap design with threaded ports for 10-32 fluidic fitting
 
 ## Files
 
-- [GL45_cap_10-32_threaded-fittings.stl](GL45_cap_10-32_threaded-fittings.stl) — printable cap mesh.
-- [CogniFlow-Threaded-Cap.step](CogniFlow-Threaded-Cap.step) — supplied CAD assembly for reference and editing. It includes tube and fitting components; check the assembly and fitting dimensions before using it as a manufacturing source.
+- [TalTechLOC_GL45_cap_10-32_threaded-fittings.stl](TalTechLOC_GL45_cap_10-32_threaded-fittings.stl) — printable cap mesh.
+- [TalTechLOC_GL45_cap_10-32_threaded-fittings.step](TalTechLOC_GL45_cap_10-32_threaded-fittings.step) — supplied CAD assembly for reference and editing. It includes tube and fitting components; check the assembly and fitting dimensions before using it as a manufacturing source.
 
 ## Printing and use
 
