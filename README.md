@@ -5,6 +5,8 @@ This repo is made for open-source microfluidic infrastructure designs made by th
 
 You will find additional instructions (if and where necessary) in the design subfolders. 
 
+- [GL45 fluidic cap with 10-32 fitting ports](SLA_GL45_10-32_Threaded_Cap/readme.md)
+
 ----
 *This is an OSHW project*
 
